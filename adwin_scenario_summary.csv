@@ -1,0 +1,49 @@
+Model,Drift_Type,Severity,Observations,Drift_Event_Count,Evaluated_Event_Count,Detected_Event_Count,Detection_Rate_Percent,Mean_Detection_Delay_Steps,Mean_Detection_Delay_Hours,Total_ADWIN_Alarms,Unmatched_Alarms
+Linear Regression,Abrupt,High,3427,1,1,1,100.0,142.0,142.0,2,1
+Linear Regression,Abrupt,Low,3427,1,1,1,100.0,750.0,750.0,1,0
+Linear Regression,Abrupt,Medium,3427,1,1,1,100.0,558.0,558.0,1,0
+Linear Regression,Gradual,High,3427,1,1,1,100.0,580.0,580.0,2,1
+Linear Regression,Gradual,Low,3427,1,1,1,100.0,1060.0,1060.0,1,0
+Linear Regression,Gradual,Medium,3427,1,1,1,100.0,964.0,964.0,1,0
+Linear Regression,Incremental,High,3427,1,0,0,,,,2,2
+Linear Regression,Incremental,Low,3427,1,0,0,,,,1,1
+Linear Regression,Incremental,Medium,3427,1,0,0,,,,1,1
+Linear Regression,Recurring,High,3427,4,3,3,100.0,216.0,216.0,4,1
+Linear Regression,Recurring,Low,3427,4,3,1,33.33333333333333,717.0,717.0,1,0
+Linear Regression,Recurring,Medium,3427,4,3,2,66.66666666666666,413.5,413.5,2,0
+Random Forest,Abrupt,High,3427,1,1,1,100.0,46.0,46.0,2,1
+Random Forest,Abrupt,Low,3427,1,1,1,100.0,270.0,270.0,2,1
+Random Forest,Abrupt,Medium,3427,1,1,1,100.0,206.0,206.0,2,1
+Random Forest,Gradual,High,3427,1,1,1,100.0,420.0,420.0,2,1
+Random Forest,Gradual,Low,3427,1,1,1,100.0,612.0,612.0,2,1
+Random Forest,Gradual,Medium,3427,1,1,1,100.0,580.0,580.0,2,1
+Random Forest,Incremental,High,3427,1,0,0,,,,4,4
+Random Forest,Incremental,Low,3427,1,0,0,,,,1,1
+Random Forest,Incremental,Medium,3427,1,0,0,,,,2,2
+Random Forest,Recurring,High,3427,4,3,3,100.0,45.333333333333336,45.333333333333336,7,4
+Random Forest,Recurring,Low,3427,4,3,2,66.66666666666666,433.0,433.0,3,1
+Random Forest,Recurring,Medium,3427,4,3,2,66.66666666666666,225.0,225.0,3,1
+SVR,Abrupt,High,3427,1,1,1,100.0,46.0,46.0,3,2
+SVR,Abrupt,Low,3427,1,1,1,100.0,942.0,942.0,2,1
+SVR,Abrupt,Medium,3427,1,1,1,100.0,526.0,526.0,3,2
+SVR,Gradual,High,3427,1,1,1,100.0,644.0,644.0,3,2
+SVR,Gradual,Low,3427,1,1,1,100.0,1284.0,1284.0,2,1
+SVR,Gradual,Medium,3427,1,1,1,100.0,1252.0,1252.0,2,1
+SVR,Incremental,High,3427,1,0,0,,,,3,3
+SVR,Incremental,Low,3427,1,0,0,,,,3,3
+SVR,Incremental,Medium,3427,1,0,0,,,,3,3
+SVR,Recurring,High,3427,4,3,2,66.66666666666666,81.0,81.0,3,1
+SVR,Recurring,Low,3427,4,3,2,66.66666666666666,465.0,465.0,3,1
+SVR,Recurring,Medium,3427,4,3,2,66.66666666666666,449.0,449.0,3,1
+XGBoost,Abrupt,High,3427,1,1,1,100.0,46.0,46.0,3,2
+XGBoost,Abrupt,Low,3427,1,1,1,100.0,238.0,238.0,3,2
+XGBoost,Abrupt,Medium,3427,1,1,1,100.0,206.0,206.0,3,2
+XGBoost,Gradual,High,3427,1,1,1,100.0,484.0,484.0,3,2
+XGBoost,Gradual,Low,3427,1,1,1,100.0,580.0,580.0,3,2
+XGBoost,Gradual,Medium,3427,1,1,1,100.0,580.0,580.0,3,2
+XGBoost,Incremental,High,3427,1,0,0,,,,4,4
+XGBoost,Incremental,Low,3427,1,0,0,,,,3,3
+XGBoost,Incremental,Medium,3427,1,0,0,,,,3,3
+XGBoost,Recurring,High,3427,4,3,3,100.0,45.333333333333336,45.333333333333336,7,4
+XGBoost,Recurring,Low,3427,4,3,2,66.66666666666666,353.0,353.0,3,1
+XGBoost,Recurring,Medium,3427,4,3,3,100.0,152.0,152.0,6,3

@@ -1,0 +1,17 @@
+Feature,Mean_Absolute_SHAP
+grid_load_mw,1616.076
+target_hour,392.4228
+load_lag_24,307.92688
+load_lag_1,101.52064
+temperature_c,42.90255
+target_day_of_week,35.905468
+load_lag_168,28.63119
+target_month,27.026188
+relative_humidity_pct,19.87929
+wind_speed_kmh,17.040745
+dew_point_c,15.435738
+frequency_hz,9.31231
+target_is_weekend,7.5647993
+precipitation_mm,6.941113
+target_day,6.827059
+wind_direction_deg,6.16695

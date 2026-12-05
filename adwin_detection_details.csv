@@ -1,0 +1,85 @@
+Model,Drift_Type,Severity,Drift_Event,Evaluation_Status,Drift_Onset_Timestamp,Detection_Status,Detection_Timestamp,Detection_Delay_Steps,Detection_Delay_Hours
+Linear Regression,Abrupt,High,1,Evaluated,2025-10-21 13:00:00,Detected,2025-10-27 11:00:00,142.0,142.0
+Linear Regression,Abrupt,Low,1,Evaluated,2025-10-21 13:00:00,Detected,2025-11-21 19:00:00,750.0,750.0
+Linear Regression,Abrupt,Medium,1,Evaluated,2025-10-21 13:00:00,Detected,2025-11-13 19:00:00,558.0,558.0
+Linear Regression,Gradual,High,1,Evaluated,2025-10-07 07:00:00,Detected,2025-10-31 11:00:00,580.0,580.0
+Linear Regression,Gradual,Low,1,Evaluated,2025-10-07 07:00:00,Detected,2025-11-20 11:00:00,1060.0,1060.0
+Linear Regression,Gradual,Medium,1,Evaluated,2025-10-07 07:00:00,Detected,2025-11-16 11:00:00,964.0,964.0
+Linear Regression,Incremental,High,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+Linear Regression,Incremental,Low,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+Linear Regression,Incremental,Medium,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+Linear Regression,Recurring,High,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+Linear Regression,Recurring,High,2,Evaluated,2025-09-15 21:00:00,Detected,2025-09-30 19:00:00,358.0,358.0
+Linear Regression,Recurring,High,3,Evaluated,2025-10-21 14:00:00,Detected,2025-10-30 03:00:00,205.0,205.0
+Linear Regression,Recurring,High,4,Evaluated,2025-11-26 06:00:00,Detected,2025-11-29 19:00:00,85.0,85.0
+Linear Regression,Recurring,Low,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+Linear Regression,Recurring,Low,2,Evaluated,2025-09-15 21:00:00,Not Detected,,,
+Linear Regression,Recurring,Low,3,Evaluated,2025-10-21 14:00:00,Detected,2025-11-20 11:00:00,717.0,717.0
+Linear Regression,Recurring,Low,4,Evaluated,2025-11-26 06:00:00,Not Detected,,,
+Linear Regression,Recurring,Medium,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+Linear Regression,Recurring,Medium,2,Evaluated,2025-09-15 21:00:00,Detected,2025-10-12 19:00:00,646.0,646.0
+Linear Regression,Recurring,Medium,3,Evaluated,2025-10-21 14:00:00,Not Detected,,,
+Linear Regression,Recurring,Medium,4,Evaluated,2025-11-26 06:00:00,Detected,2025-12-03 19:00:00,181.0,181.0
+Random Forest,Abrupt,High,1,Evaluated,2025-10-21 13:00:00,Detected,2025-10-23 11:00:00,46.0,46.0
+Random Forest,Abrupt,Low,1,Evaluated,2025-10-21 13:00:00,Detected,2025-11-01 19:00:00,270.0,270.0
+Random Forest,Abrupt,Medium,1,Evaluated,2025-10-21 13:00:00,Detected,2025-10-30 03:00:00,206.0,206.0
+Random Forest,Gradual,High,1,Evaluated,2025-10-07 07:00:00,Detected,2025-10-24 19:00:00,420.0,420.0
+Random Forest,Gradual,Low,1,Evaluated,2025-10-07 07:00:00,Detected,2025-11-01 19:00:00,612.0,612.0
+Random Forest,Gradual,Medium,1,Evaluated,2025-10-07 07:00:00,Detected,2025-10-31 11:00:00,580.0,580.0
+Random Forest,Incremental,High,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+Random Forest,Incremental,Low,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+Random Forest,Incremental,Medium,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+Random Forest,Recurring,High,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+Random Forest,Recurring,High,2,Evaluated,2025-09-15 21:00:00,Detected,2025-09-18 19:00:00,70.0,70.0
+Random Forest,Recurring,High,3,Evaluated,2025-10-21 14:00:00,Detected,2025-10-23 11:00:00,45.0,45.0
+Random Forest,Recurring,High,4,Evaluated,2025-11-26 06:00:00,Detected,2025-11-27 03:00:00,21.0,21.0
+Random Forest,Recurring,Low,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+Random Forest,Recurring,Low,2,Evaluated,2025-09-15 21:00:00,Not Detected,,,
+Random Forest,Recurring,Low,3,Evaluated,2025-10-21 14:00:00,Detected,2025-11-01 19:00:00,269.0,269.0
+Random Forest,Recurring,Low,4,Evaluated,2025-11-26 06:00:00,Detected,2025-12-21 03:00:00,597.0,597.0
+Random Forest,Recurring,Medium,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+Random Forest,Recurring,Medium,2,Evaluated,2025-09-15 21:00:00,Not Detected,,,
+Random Forest,Recurring,Medium,3,Evaluated,2025-10-21 14:00:00,Detected,2025-10-31 11:00:00,237.0,237.0
+Random Forest,Recurring,Medium,4,Evaluated,2025-11-26 06:00:00,Detected,2025-12-05 03:00:00,213.0,213.0
+SVR,Abrupt,High,1,Evaluated,2025-10-21 13:00:00,Detected,2025-10-23 11:00:00,46.0,46.0
+SVR,Abrupt,Low,1,Evaluated,2025-10-21 13:00:00,Detected,2025-11-29 19:00:00,942.0,942.0
+SVR,Abrupt,Medium,1,Evaluated,2025-10-21 13:00:00,Detected,2025-11-12 11:00:00,526.0,526.0
+SVR,Gradual,High,1,Evaluated,2025-10-07 07:00:00,Detected,2025-11-03 03:00:00,644.0,644.0
+SVR,Gradual,Low,1,Evaluated,2025-10-07 07:00:00,Detected,2025-11-29 19:00:00,1284.0,1284.0
+SVR,Gradual,Medium,1,Evaluated,2025-10-07 07:00:00,Detected,2025-11-28 11:00:00,1252.0,1252.0
+SVR,Incremental,High,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+SVR,Incremental,Low,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+SVR,Incremental,Medium,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+SVR,Recurring,High,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+SVR,Recurring,High,2,Evaluated,2025-09-15 21:00:00,Not Detected,,,
+SVR,Recurring,High,3,Evaluated,2025-10-21 14:00:00,Detected,2025-10-23 11:00:00,45.0,45.0
+SVR,Recurring,High,4,Evaluated,2025-11-26 06:00:00,Detected,2025-12-01 03:00:00,117.0,117.0
+SVR,Recurring,Low,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+SVR,Recurring,Low,2,Evaluated,2025-09-15 21:00:00,Not Detected,,,
+SVR,Recurring,Low,3,Evaluated,2025-10-21 14:00:00,Detected,2025-11-21 19:00:00,749.0,749.0
+SVR,Recurring,Low,4,Evaluated,2025-11-26 06:00:00,Detected,2025-12-03 19:00:00,181.0,181.0
+SVR,Recurring,Medium,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+SVR,Recurring,Medium,2,Evaluated,2025-09-15 21:00:00,Not Detected,,,
+SVR,Recurring,Medium,3,Evaluated,2025-10-21 14:00:00,Detected,2025-11-20 11:00:00,717.0,717.0
+SVR,Recurring,Medium,4,Evaluated,2025-11-26 06:00:00,Detected,2025-12-03 19:00:00,181.0,181.0
+XGBoost,Abrupt,High,1,Evaluated,2025-10-21 13:00:00,Detected,2025-10-23 11:00:00,46.0,46.0
+XGBoost,Abrupt,Low,1,Evaluated,2025-10-21 13:00:00,Detected,2025-10-31 11:00:00,238.0,238.0
+XGBoost,Abrupt,Medium,1,Evaluated,2025-10-21 13:00:00,Detected,2025-10-30 03:00:00,206.0,206.0
+XGBoost,Gradual,High,1,Evaluated,2025-10-07 07:00:00,Detected,2025-10-27 11:00:00,484.0,484.0
+XGBoost,Gradual,Low,1,Evaluated,2025-10-07 07:00:00,Detected,2025-10-31 11:00:00,580.0,580.0
+XGBoost,Gradual,Medium,1,Evaluated,2025-10-07 07:00:00,Detected,2025-10-31 11:00:00,580.0,580.0
+XGBoost,Incremental,High,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+XGBoost,Incremental,Low,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+XGBoost,Incremental,Medium,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+XGBoost,Recurring,High,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+XGBoost,Recurring,High,2,Evaluated,2025-09-15 21:00:00,Detected,2025-09-18 19:00:00,70.0,70.0
+XGBoost,Recurring,High,3,Evaluated,2025-10-21 14:00:00,Detected,2025-10-23 11:00:00,45.0,45.0
+XGBoost,Recurring,High,4,Evaluated,2025-11-26 06:00:00,Detected,2025-11-27 03:00:00,21.0,21.0
+XGBoost,Recurring,Low,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+XGBoost,Recurring,Low,2,Evaluated,2025-09-15 21:00:00,Not Detected,,,
+XGBoost,Recurring,Low,3,Evaluated,2025-10-21 14:00:00,Detected,2025-10-31 11:00:00,237.0,237.0
+XGBoost,Recurring,Low,4,Evaluated,2025-11-26 06:00:00,Detected,2025-12-15 19:00:00,469.0,469.0
+XGBoost,Recurring,Medium,1,Not Evaluated,2025-08-11 05:00:00,Not Evaluated,,,
+XGBoost,Recurring,Medium,2,Evaluated,2025-09-15 21:00:00,Detected,2025-09-21 11:00:00,134.0,134.0
+XGBoost,Recurring,Medium,3,Evaluated,2025-10-21 14:00:00,Detected,2025-10-31 11:00:00,237.0,237.0
+XGBoost,Recurring,Medium,4,Evaluated,2025-11-26 06:00:00,Detected,2025-11-29 19:00:00,85.0,85.0
